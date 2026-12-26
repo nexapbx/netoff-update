@@ -14,6 +14,16 @@
       "49A6B425469C97007BE997E4E44BE135D2717B1619BA333A964DDE4AD5D28639"
     ]
   },
+  "integrity": {
+    "enabled": true,
+    "force_block": false,
+    "allowed_cert_sha256": [
+      "49A6B425469C97007BE997E4E44BE135D2717B1619BA333A964DDE4AD5D28639"
+    ],
+    "blocked_app_classes": [
+      "bin.mt.signature.KillerApplication"
+    ]
+  },
   "update": {
     "forced": true,
     "title": "Update available",
