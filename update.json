@@ -1,18 +1,13 @@
 {
-  "app": "NetOff",
-  "package": "com.netoff.control",
   "version_code": 228,
   "version_name": "2.2.8",
   "download_url": "https://netoff.nexaofficial.cv/#download",
-  "mediafire_url": "https://netoff.nexaofficial.cv/#download",
   "apk_url": "https://netoff.nexaofficial.cv/NetOff_v228.apk",
   "apk_size": "6 MB",
   "apk_file_name": "NetOff_v228.apk",
   "follow_url": "https://whatsapp.com/channel/0029VbDcaoeChq6PVjfu1M1k",
-  "whatsapp_channel": "https://whatsapp.com/channel/0029VbDcaoeChq6PVjfu1M1k",
   "key_check": {
     "enabled": true,
-    "cert_sha256": "49A6B425469C97007BE997E4E44BE135D2717B1619BA333A964DDE4AD5D28639",
     "allowed_cert_sha256": [
       "49A6B425469C97007BE997E4E44BE135D2717B1619BA333A964DDE4AD5D28639"
     ]
@@ -28,7 +23,6 @@
     ]
   },
   "update": {
-    "forced": true,
     "title": "Update available",
     "message": "A new version of NetOff is available. Please update to continue with the latest improvements."
   }
