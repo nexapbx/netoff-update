@@ -15,7 +15,7 @@
     ]
   },
   "update": {
-    "forced": false,
+    "forced": true,
     "title": "Update available",
     "message": "A new version of NetOff is available. Please update to continue with the latest improvements."
   }
